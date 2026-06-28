@@ -1,0 +1,113 @@
+<!-- NAME: YASH CHAUDHARY, SECTION: 15 , ROLL NO: 2502901520419-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PulseBoard Dashboard</title>
+  <link href="css/bootstrap.css" rel="stylesheet">
+  
+</head>
+<body>
+<div class="container-fluid">
+  <div class="row">
+    <div class="col-2 bg-dark text-white sidebar p-3">
+      <h3> Pulse board</h3>
+      <div class="list-group">
+        <a href="#" class="list-group-item list-group-item-action active">Overview</a>
+        <a href="#" class="list-group-item list-group-item-action">Services</a>
+        <a href="#" class="list-group-item list-group-item-action">Alerts</a>
+        <a href="#" class="list-group-item list-group-item-action">Logs</a>
+      </div> 
+    </div>
+  
+
+    <div class="col-10 p-4">
+      <h2>inferast structure overview</h2>
+      <div class="row">
+        <div class="col-md-3">
+          <div class="card metric-card">
+            <div class="card-body">
+              <h5>CPU</h5>
+              <div class="display-6 text-success" id="cpu">45%</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card metric-card">
+            <div class="card-body">
+              <h5>Memory</h5>
+              <div class="display-6 text-warning" id="memory">72%</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card metric-card">
+            <div class="card-body">
+              <h5>Disk</h5>
+              <div class="display-6 text-danger" id="disk">90%</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card metric-card">
+            <div class="card-body">
+              <h5>Network</h5>
+              <div class="display-6 text-success" id="network">30%</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h2 class="mt-4">Services</h2>
+      <div class="list-group" id="services">
+        <button class="list-group-item list-group-item-action d-flex justify-content-between align-items-center"
+                data-bs-toggle="modal" data-bs-target="#serviceModal">
+          <div>
+            <strong>Auth Service</strong> — web-1 — 120ms
+          </div>
+          <span class="badge bg-success">Operational</span>
+        </button>
+        <button class="list-group-item list-group-item-action d-flex justify-content-between align-items-center"
+                data-bs-toggle="modal" data-bs-target="#serviceModal">
+          <div>
+            <strong>Payments</strong> — pay-01 — 350ms
+          </div>
+          <span class="badge bg-warning">Degraded</span>
+        </button>
+        <button class="list-group-item list-group-item-action d-flex justify-content-between align-items-center"
+                data-bs-toggle="modal" data-bs-target="#serviceModal">
+          <div>
+            <strong>Search</strong> — db-01 — timeout
+          </div>
+          <span class="badge bg-danger">Down</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="serviceModal" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Service Details</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Host:</strong> host01</p>
+        <p><strong>Status:</strong> Operational</p>
+        <p><strong>Response:</strong> 120ms</p>
+        <p><strong>Timestamp:</strong> 2026-06-25 11:24</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
+
+
+
+
